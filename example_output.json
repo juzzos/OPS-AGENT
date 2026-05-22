@@ -1,0 +1,130 @@
+{
+  "checklist": [
+    {
+      "task": "KYC completed",
+      "owner": "ops",
+      "due_date": "2026-05-27",
+      "status": "pending"
+    },
+    {
+      "task": "First stipend released",
+      "owner": "ops",
+      "due_date": "2026-05-31",
+      "status": "pending"
+    },
+    {
+      "task": "QDB housing confirmed",
+      "owner": "ops",
+      "due_date": "2026-05-27",
+      "status": "pending"
+    },
+    {
+      "task": "Slack channels created (fellow-facing + studio-only)",
+      "owner": "tech",
+      "due_date": "2026-05-29",
+      "status": "pending"
+    },
+    {
+      "task": "Linear project loaded from template",
+      "owner": "tech",
+      "due_date": "2026-05-29",
+      "status": "pending"
+    },
+    {
+      "task": "Claude.ai project live",
+      "owner": "tech",
+      "due_date": "2026-05-30",
+      "status": "pending"
+    },
+    {
+      "task": "Drive folder structured per template",
+      "owner": "tech",
+      "due_date": "2026-05-30",
+      "status": "pending"
+    },
+    {
+      "task": "Physical welcome kit ready",
+      "owner": "welcome-pack",
+      "due_date": "2026-05-31",
+      "status": "pending"
+    },
+    {
+      "task": "Day-1 schedule sent to fellow",
+      "owner": "welcome-pack",
+      "due_date": "2026-05-31",
+      "status": "pending"
+    }
+  ],
+  "slack_messages": {
+    "ops": "@ops — 3 onboarding tasks due for Ahmad Al-Farsi (start date: 2026-06-01). Please confirm completion by 17:00 Doha time on each due date:\n\n• KYC completed — due Wed 27 May\n• QDB housing confirmed — due Wed 27 May\n• First stipend released — due Sun 31 May\n\nAlso flagging 2 overdue ops items that need immediate resolution:\n• Ahmed Al-Mansoori — QDB housing confirmed (5 days overdue, was due 17 May)\n• Noor Al-Marri — First stipend released (1 day overdue, was due 22 May)\n\nPlease update task statuses in Linear once complete.",
+    "tech": "@tech — 4 onboarding tasks due for Ahmad Al-Farsi (start date: 2026-06-01). Please confirm completion by 17:00 Doha time on each due date:\n\n• Slack channels created (fellow-facing + studio-only) — due Fri 29 May\n• Linear project loaded from template — due Fri 29 May\n• Claude.ai project live — due Sat 30 May\n• Drive folder structured per template — due Sat 30 May\n\nAlso flagging 2 overdue tech items:\n• Ahmed Al-Mansoori — Claude.ai project live (3 days overdue)\n• Ahmed Al-Mansoori — Drive folder structured (3 days overdue)\n\nPlease update task statuses in Linear once complete.",
+    "welcome_pack": "@welcome-pack — 2 onboarding tasks due for Ahmad Al-Farsi (start date: 2026-06-01). Please confirm completion by 17:00 Doha time on each due date:\n\n• Physical welcome kit ready — due Sun 31 May\n• Day-1 schedule sent to fellow — due Sun 31 May\n\nAll clear on your queue — no overdue items. Please update task statuses in Linear once complete."
+  },
+  "overdue_alerts": [
+    {
+      "fellow": "Ahmed Al-Mansoori",
+      "task": "QDB housing confirmed",
+      "owner": "ops",
+      "due_date": "2026-05-17",
+      "days_overdue": 5
+    },
+    {
+      "fellow": "Ahmed Al-Mansoori",
+      "task": "Claude.ai project live",
+      "owner": "tech",
+      "due_date": "2026-05-20",
+      "days_overdue": 2
+    },
+    {
+      "fellow": "Ahmed Al-Mansoori",
+      "task": "Drive folder structured per template",
+      "owner": "tech",
+      "due_date": "2026-05-20",
+      "days_overdue": 2
+    },
+    {
+      "fellow": "Yousef Al-Kuwari",
+      "task": "KYC completed",
+      "owner": "ops",
+      "due_date": "2026-05-26",
+      "days_overdue": 0
+    },
+    {
+      "fellow": "Noor Al-Marri",
+      "task": "First stipend released",
+      "owner": "ops",
+      "due_date": "2026-05-22",
+      "days_overdue": 1
+    },
+    {
+      "fellow": "Noor Al-Marri",
+      "task": "Claude.ai project live",
+      "owner": "tech",
+      "due_date": "2026-05-21",
+      "days_overdue": 1
+    },
+    {
+      "fellow": "Noor Al-Marri",
+      "task": "Drive folder structured per template",
+      "owner": "tech",
+      "due_date": "2026-05-21",
+      "days_overdue": 1
+    }
+  ],
+  "summary": "9 onboarding tasks pending for Ahmad Al-Farsi (start 2026-06-01); 7 overdue items across active fellows — ops must urgently resolve Ahmed Al-Mansoori's QDB housing (5 days overdue) and Noor Al-Marri's stipend (1 day overdue), tech must close Claude.ai and Drive tasks for Ahmed Al-Mansoori and Noor Al-Marri.",
+  "slack_delivery": {
+    "status": "sent",
+    "details": {
+      "ops": { "channel": "#ops", "sent": true },
+      "tech": { "channel": "#tech", "sent": true },
+      "welcome_pack": { "channel": "#welcome-pack", "sent": true }
+    }
+  },
+  "metadata": {
+    "data_source": "google_sheets",
+    "fellow": "Ahmad Al-Farsi",
+    "start_date": "2026-06-01",
+    "generated_at": "2026-05-22 17:45:03",
+    "timezone": "UTC+3 (Doha)"
+  }
+}

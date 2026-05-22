@@ -1,0 +1,18 @@
+## Example Input
+
+Run the agent with a fellow name and start date:
+
+    python main.py "Ahmad Al-Farsi" "2026-06-01"
+
+This tells the agent:
+- A new fellow named Ahmad Al-Farsi is joining
+- His start date is June 1, 2026
+- Generate his onboarding checklist and check for overdue items across all fellows
+
+The agent will:
+1. Read the fellow roster from Google Sheets (or use simulated data)
+2. Calculate due dates for all 9 onboarding tasks
+3. Check which items are overdue for existing fellows
+4. Call Claude API to generate Slack messages
+5. Post to Slack channels (if configured)
+6. Save structured JSON output to output.json

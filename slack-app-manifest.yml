@@ -1,0 +1,26 @@
+display_information:
+  name: Utopia Ops Agent
+  description: Onboarding automation agent for Utopia Studio operations team
+  background_color: "#1a1a2e"
+  long_description: |
+    This bot posts onboarding checklists, due date reminders, and overdue alerts
+    to the ops, tech, and welcome-pack channels whenever a new fellow joins.
+    It is part of Utopia OS — the studio's shared agent network.
+
+features:
+  bot_user:
+    display_name: Utopia Ops Agent
+    always_online: true
+
+oauth_config:
+  scopes:
+    bot:
+      - chat:write
+      - chat:write.public
+      - channels:read
+      - groups:read
+
+settings:
+  org_deploy_enabled: false
+  socket_mode_enabled: false
+  token_rotation_enabled: false
